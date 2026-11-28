@@ -4,8 +4,6 @@ Private speech-to-text that runs entirely on your own computer. Stack-Clips clea
 
 ![The Stack-Clips page next to a Lighthouse report](interface-data.svg)
 
-*The page on the left, with Lighthouse results for it on the right. The original screenshot is in [docs/interface-screenshot.png](docs/interface-screenshot.png).*
-
 ## What it does
 
 - Transcribes audio and video files, or a recording made with your microphone.
