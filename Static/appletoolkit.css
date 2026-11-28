@@ -1,0 +1,72 @@
+/* appletoolkit.css: small set of reusable controls (buttons, switches, fields, cards) */
+:root {
+  --bg: #eeebf6;
+  --surface: #ffffff;
+  --ink: #211b33;
+  --muted: #655e7d;
+  --line: #d9d4e8;
+  --accent: #5b2fd0;
+  --accent-ink: #ffffff;
+  --accent-soft: #e6dffa;
+  --cut: #c72a63;
+  --cut-soft: #f9dde7;
+  --ok: #17785a;
+  --radius: 14px;
+  --radius-sm: 9px;
+  --font-ui: system-ui, -apple-system, "Segoe UI Variable Text", "Segoe UI", Roboto, sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17132a; --surface: #221c3a; --ink: #f0ecfb; --muted: #aaa3c4; --line: #3a3257;
+    --accent: #9b7bff; --accent-ink: #130e26; --accent-soft: #35296a;
+    --cut: #ff7aa3; --cut-soft: #4a2238; --ok: #5fd3a6;
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
+
+.btn {
+  font: 600 1rem var(--font-ui); display: inline-flex; align-items: center; gap: .5rem;
+  min-height: 44px; padding: 0 1.25rem; border-radius: var(--radius-sm); border: 1px solid transparent;
+  cursor: pointer; text-decoration: none; transition: background-color .15s, opacity .15s;
+}
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { opacity: .9; }
+.btn-quiet { background: transparent; color: var(--ink); border-color: var(--line); }
+.btn-quiet:hover { background: var(--accent-soft); }
+.btn[disabled] { opacity: .45; cursor: not-allowed; }
+
+/* switch: <label class="switch"><input type="checkbox"><span class="track"></span> text</label> */
+.switch { display: flex; align-items: flex-start; gap: .75rem; cursor: pointer; }
+.switch input { position: absolute; opacity: 0; }
+.switch .track {
+  flex: none; width: 44px; height: 26px; margin-top: 2px; border-radius: 13px; background: var(--line);
+  position: relative; transition: background-color .2s;
+}
+.switch .track::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%;
+  background: #fff; transition: transform .2s;
+}
+.switch input:checked + .track { background: var(--accent); }
+.switch input:checked + .track::after { transform: translateX(18px); }
+.switch input:focus-visible + .track { outline: 3px solid var(--accent); outline-offset: 2px; }
+.switch small { display: block; color: var(--muted); font-size: .875rem; }
+
+.field { display: grid; gap: .35rem; }
+.field label { font-weight: 600; }
+.select {
+  font: inherit; color: var(--ink); background: var(--surface); min-height: 44px; padding: 0 .75rem;
+  border: 1px solid var(--line); border-radius: var(--radius-sm);
+}
+
+.badge { display: inline-flex; align-items: center; gap: .5rem; font-size: .9rem; color: var(--muted); }
+.badge::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--line); }
+.badge[data-state="ready"]::before { background: var(--ok); }
+.badge[data-state="loading"]::before { background: var(--cut); }
+
+.notice { padding: .75rem 1rem; border-radius: var(--radius-sm); background: var(--accent-soft); }
+.notice[data-kind="error"] { background: var(--cut-soft); color: var(--cut); }

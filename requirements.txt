@@ -1,0 +1,9 @@
+torch
+transformers>=4.46
+accelerate
+numpy
+orjson
+fastapi
+uvicorn
+python-multipart
+# also needed on your PATH: ffmpeg

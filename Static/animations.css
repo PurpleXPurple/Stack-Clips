@@ -1,0 +1,30 @@
+/* animations.css: one hero moment (fillers get cut), plus feedback for actions */
+
+/* Hero: the filler chips are struck through, then collapse so the sentence closes up. */
+.demo .cut { animation: collapse .55s ease-in forwards; animation-delay: calc(1.1s + var(--i) * .8s + .35s); }
+.demo .cut::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 52%; height: 3px; background: var(--cut);
+  transform: scaleX(0); transform-origin: left; animation: strike .35s ease-out forwards;
+  animation-delay: calc(1.1s + var(--i) * .8s);
+}
+@keyframes strike { to { transform: scaleX(1); } }
+@keyframes collapse { to { max-width: 0; padding-left: 0; padding-right: 0; margin: 0; opacity: 0; } }
+
+/* Result reveal after a transcription finishes (answers the person's action) */
+.reveal { animation: reveal .35s ease-out; }
+@keyframes reveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* Indeterminate progress while the model works */
+.progress { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.progress::before { content: ""; display: block; width: 35%; height: 100%; background: var(--accent); border-radius: 3px; animation: slide 1.2s ease-in-out infinite; }
+@keyframes slide { from { transform: translateX(-100%); } to { transform: translateX(300%); } }
+
+/* Recording pulse */
+.recording .rec-dot { animation: pulse 1.1s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(1.35); opacity: .6; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .demo .cut { animation: none; max-width: 0; padding: 0; margin: 0; opacity: 0; }
+  .demo .cut::after, .progress::before, .recording .rec-dot, .reveal { animation: none; }
+  .progress::before { width: 100%; }
+}

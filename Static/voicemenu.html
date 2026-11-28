@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="appletoolkit.css"><link rel="stylesheet" href="main.css"><link rel="stylesheet" href="animations.css"><title>Voice menu: Stack-Clips</title></head><body>
+<header class="site"><div class="wrap"><a class="wordmark" href="index.html">Stack-Clips</a><nav class="site" aria-label="Main"><a href="index.html" >Transcribe</a><a href="voicemenu.html" aria-current="page">Voice menu</a><a href="ToS.html" >Terms</a></nav></div></header>
+<main class="wrap">
+<div id="update" class="notice" hidden></div>
+<section class="hero" style="padding-bottom:1rem"><h1 style="font-size:clamp(2rem,5vw,3rem)">Voice menu</h1><p class="lede">Record with your microphone and set how audio is cleaned up. Settings are saved in this browser.</p></section>
+<section class="card" aria-labelledby="rec-h"><h2 id="rec-h">Record</h2>
+<div class="rec-row" id="rec-row"><button class="btn btn-primary" id="rec">Start recording</button><span class="rec-dot" aria-hidden="true"></span><span class="timer" id="timer" aria-live="off">0:00</span><span class="badge" id="status" data-state="loading">Checking the model</span></div>
+<div class="progress" id="progress" hidden role="progressbar" aria-label="Transcribing" style="margin-top:1rem"></div>
+<p class="notice" id="notice" hidden role="alert"></p>
+<div id="result" class="result" hidden>
+  <p class="transcript" id="text"></p>
+  <dl class="stats"><div><dt>Original length</dt><dd id="st-before"></dd></div><div><dt>After clean-up</dt><dd id="st-after"></dd></div><div><dt>Fillers cut</dt><dd id="st-fillers"></dd></div></dl>
+  <audio id="audio" controls></audio>
+  <div class="actions"><button class="btn btn-quiet" id="copy">Copy text</button><button class="btn btn-quiet" id="dl-text">Download text</button><a class="btn btn-quiet" id="dl-audio" download="stack-clips-clean.wav">Download clean audio</a></div>
+</div>
+</section>
+<section class="card" style="margin-top:1.5rem" aria-labelledby="set-h"><h2 id="set-h">Settings</h2>
+<div class="settings">
+<div class="field"><label for="lang">Spoken language</label><select class="select" id="lang" data-setting="language"><option value="auto">Detect automatically</option><option value="en">English</option><option value="ar">Arabic</option><option value="fr">French</option><option value="de">German</option><option value="es">Spanish</option><option value="it">Italian</option><option value="pt">Portuguese</option><option value="tr">Turkish</option><option value="ru">Russian</option><option value="hi">Hindi</option><option value="ja">Japanese</option><option value="zh">Chinese</option></select></div>
+<label class="switch"><input type="checkbox" data-setting="denoise"><span class="track"></span><span>Reduce background noise</span></label>
+<label class="switch"><input type="checkbox" data-setting="fillers"><span class="track"></span><span>Cut um, uh and eh<small>The filler words are removed from the audio before it reaches the model.</small></span></label>
+<label class="switch"><input type="checkbox" data-setting="silence"><span class="track"></span><span>Trim silence<small>Done right after the fillers are cut.</small></span></label>
+<label class="switch"><input type="checkbox" data-setting="checkUpdates"><span class="track"></span><span>Check GitHub for updates<small>Off by default. This is the only thing that contacts another server.</small></span></label>
+<div><button class="btn btn-quiet" id="check-now">Check for updates now</button></div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap"><span>MIT licensed. Copyright 2026 PurpleXPurple.</span><span><a href="ToS.html">Terms of service</a> and <a href="https://github.com/PurpleXPurple/Stack-Clips">source on GitHub</a></span></div></footer>
+<script src="server.js"></script><script src="updater.js"></script><script src="main.js"></script></body></html>

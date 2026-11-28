@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 625" width="1200" height="625" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">Stack-Clips interface and Lighthouse results</title>
+  <desc id="d">Left: the Stack-Clips page with the heading "Transcribe on your own computer", the example sentence with fillers cut, and the file transcription card with three switches. Right: a Lighthouse report with Performance 64, Accessibility 94, Best Practices 100 and SEO 90.</desc>
+  <defs>
+    <style>
+      .serif { font-family: "Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; }
+      .sans { font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+      .ink { fill: #f0ecfb; } .muted { fill: #aaa3c4; }
+      .lh { fill: #e8eaed; } .lhm { fill: #9aa0a6; }
+    </style>
+  </defs>
+
+  <!-- ============ left: the app ============ -->
+  <rect width="603" height="625" fill="#17132a"/>
+  <text x="27" y="29" class="serif ink" font-size="15" font-weight="700">Stack-Clips</text>
+  <g class="sans ink" font-size="11">
+    <text x="422" y="27">Transcribe</text><rect x="422" y="33" width="50" height="1.5" fill="#9b7bff"/>
+    <text x="482" y="27">Voice menu</text><text x="550" y="27">Terms</text>
+  </g>
+  <g class="serif ink" font-size="36" font-weight="700">
+    <text x="27" y="112">Transcribe on</text><text x="27" y="151">your own</text><text x="27" y="190">computer.</text>
+  </g>
+  <g class="sans muted" font-size="11.5">
+    <text x="27" y="218">Stack-Clips cleans up the audio, cuts the ums, uhs and ehs, and</text>
+    <text x="27" y="234">trims dead air before Whisper hears a word. Nothing is uploaded</text>
+    <text x="27" y="251">anywhere.</text>
+  </g>
+  <rect x="27.500" y="275.500" width="400" height="42" rx="9" fill="#221c3a" stroke="#3a3257"/>
+  <text x="42" y="302" class="serif ink" font-size="14">So the plan is  to ship it  on Friday  if the tests pass.</text>
+
+  <rect x="27.500" y="343.500" width="550" height="250" rx="12" fill="#221c3a" stroke="#3a3257"/>
+  <text x="43" y="372" class="serif ink" font-size="16" font-weight="700">Transcribe a file</text>
+  <rect x="44" y="387" width="518" height="90" rx="9" fill="#17132a" stroke="#3a3257" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <g class="sans ink" font-size="11" text-anchor="middle">
+    <text x="303" y="426" font-weight="600">Drop an audio or video file here</text>
+    <text x="303" y="448">or press to browse</text>
+  </g>
+  <g class="sans ink" font-size="11">
+    <rect x="44" y="495" width="28" height="16" rx="8" fill="#9b7bff"/><circle cx="63" cy="503" r="6" fill="#fff"/>
+    <text x="78" y="507">Reduce background noise</text>
+    <rect x="220" y="495" width="28" height="16" rx="8" fill="#3a3257"/><circle cx="231" cy="503" r="6" fill="#fff"/>
+    <text x="254" y="507">Cut um, uh and eh</text>
+    <text x="254" y="523" class="muted" font-size="9">Takes an extra pass, so it is</text>
+    <text x="254" y="536" class="muted" font-size="9">slower.</text>
+    <rect x="396" y="495" width="28" height="16" rx="8" fill="#9b7bff"/><circle cx="415" cy="503" r="6" fill="#fff"/>
+    <text x="430" y="507">Trim silence</text>
+  </g>
+  <rect x="44" y="551" width="71" height="28" rx="6" fill="#9b7bff" opacity=".55"/>
+  <text x="79.500" y="569" class="sans" font-size="10.500" font-weight="600" fill="#17132a" text-anchor="middle">Transcribe</text>
+  <circle cx="125" cy="565" r="3.500" fill="#5fd3a6"/>
+  <text x="133" y="568" class="sans muted" font-size="9">Model ready on GPU: NVIDIA GeForce GTX 1050 Ti</text>
+
+  <!-- ============ right: Lighthouse ============ -->
+  <rect x="603" width="597" height="625" fill="#202124"/>
+  <rect x="603" width="597" height="34" fill="#292a2d"/>
+  <g class="sans lh" font-size="7.500">
+    <text x="666" y="10">Elements</text><text x="714" y="10">Console</text><text x="759" y="10">Sources</text><text x="806" y="10">Network</text>
+    <text x="856" y="10">Performance</text><text x="907" y="10">Memory</text><text x="942" y="10">Application</text><text x="987" y="10">Security</text>
+    <text x="1031" y="10" fill="#8ab4f8">Lighthouse</text>
+  </g>
+  <rect x="1031" y="14" width="40" height="1.500" fill="#8ab4f8"/>
+  <text x="647" y="28" class="sans lhm" font-size="8">10:13:08 AM · 127.0.0.1:8765</text>
+  <rect x="603" y="34" width="597" height="22" fill="#000"/>
+  <text x="642" y="48" class="sans lh" font-size="8">http://127.0.0.1:8765/index.html</text>
+
+  <g class="sans" text-anchor="middle">
+    <g transform="rotate(-90 769 92)"><circle cx="769" cy="92" r="22" fill="#4a3a14" fill-opacity=".4" stroke="#4a3a14" stroke-width="3.500"/><circle cx="769" cy="92" r="22" fill="none" stroke="#ffa400" stroke-width="3.500" stroke-dasharray="88.500 138.200" stroke-linecap="round"/></g>
+    <g transform="rotate(-90 836 92)"><circle cx="836" cy="92" r="22" fill="none" stroke="#12331f" stroke-width="3.500"/><circle cx="836" cy="92" r="22" fill="none" stroke="#0cce6b" stroke-width="3.500" stroke-dasharray="129.900 138.200" stroke-linecap="round"/></g>
+    <g transform="rotate(-90 903 92)"><circle cx="903" cy="92" r="22" fill="none" stroke="#0cce6b" stroke-width="3.500"/></g>
+    <g transform="rotate(-90 969 92)"><circle cx="969" cy="92" r="22" fill="none" stroke="#12331f" stroke-width="3.500"/><circle cx="969" cy="92" r="22" fill="none" stroke="#0cce6b" stroke-width="3.500" stroke-dasharray="124.400 138.200" stroke-linecap="round"/></g>
+    <text x="769" y="97" font-size="15" fill="#ffa400">64</text>
+    <text x="836" y="97" font-size="15" fill="#0cce6b">94</text>
+    <text x="903" y="97" font-size="15" fill="#0cce6b">100</text>
+    <text x="969" y="97" font-size="15" fill="#0cce6b">90</text>
+    <text x="769" y="131" font-size="8.500" class="lh">Performance</text>
+    <text x="836" y="131" font-size="8.500" class="lh">Accessibility</text>
+    <text x="903" y="124" font-size="8.500" class="lh">Best</text><text x="903" y="138" font-size="8.500" class="lh">Practices</text>
+    <text x="969" y="131" font-size="8.500" class="lh">SEO</text>
+    <rect x="1003" y="75" width="66" height="34" rx="8" fill="#3a2f12"/>
+    <rect x="1018" y="87" width="7" height="7" fill="#ffa400"/><text x="1030" y="94" font-size="10" fill="#e8eaed" text-anchor="start">1/2</text>
+    <text x="1036" y="125" font-size="8.500" class="lh">Agentic</text><text x="1036" y="139" font-size="8.500" class="lh">Browsing</text>
+
+    <g transform="rotate(-90 776 246)"><circle cx="776" cy="246" r="44" fill="#3a2f12" fill-opacity=".35" stroke="#4a3a14" stroke-width="4"/><circle cx="776" cy="246" r="44" fill="none" stroke="#0cce6b" stroke-width="4" stroke-dasharray="177 276.500" stroke-linecap="round"/></g>
+    <text x="776" y="256" font-size="28" fill="#ffa400">64</text>
+    <text x="776" y="323" font-size="14" class="lh">Performance</text>
+  </g>
+  <rect x="962" y="208" width="136" height="138" rx="2" fill="#17132a" stroke="#3a3a3a"/>
+  <rect x="970" y="226" width="60" height="20" fill="#2a2150"/>
+  <text x="972" y="232" class="serif" font-size="7" font-weight="700" fill="#f0ecfb">Transcribe on</text>
+  <text x="972" y="240" class="serif" font-size="7" font-weight="700" fill="#f0ecfb">your own computer.</text>
+  <rect x="970" y="262" width="118" height="46" rx="3" fill="#221c3a"/>
+
+  <text x="663" y="421" class="sans lhm" font-size="8">METRICS</text>
+  <line x1="663" y1="428" x2="1137" y2="428" stroke="#3c4043"/>
+  <g class="sans">
+    <circle cx="668" cy="450" r="3" fill="#0cce6b"/><text x="679" y="453" class="lh" font-size="8">First Contentful Paint</text>
+    <text x="679" y="476" font-size="15" fill="#0cce6b">0.4 s</text>
+    <circle cx="914" cy="450" r="3" fill="#0cce6b"/><text x="925" y="453" class="lh" font-size="8">Largest Contentful Paint</text>
+    <text x="925" y="476" font-size="15" fill="#0cce6b">0.4 s</text>
+    <line x1="663" y1="486" x2="1137" y2="486" stroke="#3c4043"/>
+    <path d="M668 499 l3.500 6.500 h-7z" fill="#ff4e42"/><text x="679" y="505" class="lh" font-size="8">Total Blocking Time</text>
+    <text x="679" y="529" font-size="15" fill="#ff4e42">2,040 ms</text>
+    <circle cx="914" cy="502" r="3" fill="#0cce6b"/><text x="925" y="505" class="lh" font-size="8">Cumulative Layout Shift</text>
+    <text x="925" y="529" font-size="15" fill="#0cce6b">0</text>
+    <line x1="663" y1="540" x2="1137" y2="540" stroke="#3c4043"/>
+    <path d="M668 553 l3.500 6.500 h-7z" fill="#ff4e42"/><text x="679" y="559" class="lh" font-size="8">Speed Index</text>
+    <text x="679" y="583" font-size="15" fill="#ff4e42">2.6 s</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowYzNmNmQ0Ni1hNTBlLTRiMzAtOGExZS0yNTI3NzU3NjQ2OTIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaC3SVZH2iPvi89tyN95uFzIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowMGM4YmZiYS0wMGQ5LTQ4NjQtODNlZC03ZWY5NDA3ZWRiZTRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo7kVCdiVtjp3LcTe8+mYGAgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggDUB4+wD4l+5LdhKzM+bCqFfKddBqqQ28tJvWMf32FW2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNq42dAcmdU4FM2hmnnHlf0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPggh9R33Oi6uoeyioeF8kPfadUD6OY7D+XShephif1mZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSGcZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjBjM2Y2ZDQ2LWE1MGUtNGIzMC04YTFlLTI1Mjc3NTc2NDY5Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjhiNTIwYWNjLTBjNjktNGQwYS1iZWFmLTdlODU0MzVkYTQ0NHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCANQHj7APiX7kt2ErMz5sKoV8p10GqpDby0m9Yx/fYVbaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggmCpX3TRTJfXYlC+yZbUmXYBfkmzBgamVEp1sM+NeoKCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg4/BhRY48mloagkcbK63I7rjWl9QqKVS4yjfrJMJaoGh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAMGxn1X255EN3frlUdJKHRRw8ai1FJm+muAhWD/91bRwnLOIQ3NKdoG3iyPgZ+I+KexGzPJf84ge7ruuXVIZrM=</c2pa:manifest></metadata></svg>

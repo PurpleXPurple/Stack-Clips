@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="appletoolkit.css"><link rel="stylesheet" href="main.css"><link rel="stylesheet" href="animations.css"><title>Stack-Clips: private transcription on your own computer</title></head><body>
+<header class="site"><div class="wrap"><a class="wordmark" href="index.html">Stack-Clips</a><nav class="site" aria-label="Main"><a href="index.html" aria-current="page">Transcribe</a><a href="voicemenu.html" >Voice menu</a><a href="ToS.html" >Terms</a></nav></div></header>
+<main class="wrap">
+<div id="update" class="notice" hidden></div>
+<section class="hero">
+<h1>Transcribe on your own computer.</h1>
+<p class="lede">Stack-Clips cleans up the audio, cuts the ums, uhs and ehs, and trims dead air before Whisper hears a word. Nothing is uploaded anywhere.</p>
+<p class="demo" role="img" aria-label="Example transcript: So the plan is to ship it on Friday if the tests pass. The fillers um, uh and eh are cut out.">
+<span>So the plan is</span> <span class="cut" style="--i:0">um</span> <span>to ship it</span> <span class="cut" style="--i:1">uh</span> <span>on Friday</span> <span class="cut" style="--i:2">eh</span> <span>if the tests pass.</span></p>
+</section>
+<section class="card" aria-labelledby="t-h">
+<h2 id="t-h">Transcribe a file</h2>
+<div class="drop" id="drop" role="button" tabindex="0" aria-label="Choose an audio or video file"><span class="name" id="file-name">Drop an audio or video file here</span><span>or press to browse</span></div>
+<input type="file" id="file" accept="audio/*,video/*" class="sr-only" tabindex="-1">
+<div class="options">
+<label class="switch"><input type="checkbox" data-setting="denoise"><span class="track"></span><span>Reduce background noise</span></label>
+<label class="switch"><input type="checkbox" data-setting="fillers"><span class="track"></span><span>Cut um, uh and eh<small>Takes an extra pass, so it is slower.</small></span></label>
+<label class="switch"><input type="checkbox" data-setting="silence"><span class="track"></span><span>Trim silence</span></label>
+</div>
+<div class="actions"><button class="btn btn-primary" id="run" disabled>Transcribe</button><span class="badge" id="status" data-state="loading">Checking the model</span></div>
+<div class="progress" id="progress" hidden role="progressbar" aria-label="Transcribing" style="margin-top:1rem"></div>
+<p class="notice" id="notice" hidden role="alert"></p>
+<div id="result" class="result" hidden>
+  <p class="transcript" id="text"></p>
+  <dl class="stats"><div><dt>Original length</dt><dd id="st-before"></dd></div><div><dt>After clean-up</dt><dd id="st-after"></dd></div><div><dt>Fillers cut</dt><dd id="st-fillers"></dd></div></dl>
+  <audio id="audio" controls></audio>
+  <div class="actions"><button class="btn btn-quiet" id="copy">Copy text</button><button class="btn btn-quiet" id="dl-text">Download text</button><a class="btn btn-quiet" id="dl-audio" download="stack-clips-clean.wav">Download clean audio</a></div>
+</div>
+</section>
+<section class="prose" aria-labelledby="terms-h"><h2 id="terms-h">Terms in short</h2>
+<p>Stack-Clips is free software under the MIT license. It runs on your computer and does not send your audio anywhere. Transcripts can contain mistakes, so check anything important. You are responsible for having the right to transcribe the audio you use. The software comes without warranty. Read the <a href="ToS.html">full terms</a>.</p></section>
+</main>
+<footer class="site"><div class="wrap"><span>MIT licensed. Copyright 2026 PurpleXPurple.</span><span><a href="ToS.html">Terms of service</a> and <a href="https://github.com/PurpleXPurple/Stack-Clips">source on GitHub</a></span></div></footer>
+<script src="server.js"></script><script src="updater.js"></script><script src="main.js"></script></body></html>
